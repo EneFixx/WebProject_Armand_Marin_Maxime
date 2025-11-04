@@ -1,0 +1,3 @@
+-> Read the content of sample.txt
+-> Have to downald node extension
+-> have to be in the file "js-files"
